@@ -1,0 +1,9 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: capimovil-notificaciones-service
+
+  mongodb:
+    uri: mongodb://localhost:27017/capimovil_notificaciones
