@@ -1,5 +1,14 @@
 HELP.md
 target/
+.env
+.env.*
+!.env.example
+application-local-secret.yml
+application-secret.yml
+application-prod-secret.yml
+logs/
+*.log
+*.launch
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
