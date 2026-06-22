@@ -4,6 +4,7 @@ import java.time.Instant;
 
 public record NotificacionResponse(
         String id,
+        String eventId,
         String idUsuario,
         String idEstudiante,
         String idRecorrido,

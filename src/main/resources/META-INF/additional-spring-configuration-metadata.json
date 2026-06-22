@@ -1,5 +1,13 @@
 {"properties": [{
-  "name": "data.mongodb.uri",
+  "name": "spring.data.mongodb.uri",
   "type": "java.lang.String",
-  "description": "A description for 'data.mongodb.uri'"
+  "description": "MongoDB connection URI for the notifications service."
+}, {
+  "name": "app.jwt.secret",
+  "type": "java.lang.String",
+  "description": "Shared JWT signing secret used to validate backend and client tokens."
+}, {
+  "name": "app.cors.allowed-origin-patterns",
+  "type": "java.lang.String",
+  "description": "Comma-separated CORS origin patterns allowed to call the notifications API."
 }]}
