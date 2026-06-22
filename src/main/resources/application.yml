@@ -11,8 +11,9 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-      database: ${MONGODB_DATABASE:capimovil_notificaciones}
       auto-index-creation: true
+  mongodb:
+    database: ${MONGODB_DATABASE:capimovil_notificaciones}
 
 management:
   endpoints:
@@ -47,8 +48,8 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-      database: ${MONGODB_DATABASE:capimovil_notificaciones}
-
+  mongodb:
+    database: ${MONGODB_DATABASE:capimovil_notificaciones}
 app:
   jwt:
     secret: ${APP_JWT_SECRET}
@@ -62,8 +63,8 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-      database: ${MONGODB_DATABASE:capimovil_notificaciones}
-
+  mongodb:
+    database: ${MONGODB_DATABASE:capimovil_notificaciones}
 app:
   jwt:
     secret: ${APP_JWT_SECRET}
@@ -77,8 +78,8 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-      database: ${MONGODB_DATABASE:capimovil_notificaciones}
-
+  mongodb:
+    database: ${MONGODB_DATABASE:capimovil_notificaciones}
 app:
   jwt:
     secret: ${APP_JWT_SECRET}
