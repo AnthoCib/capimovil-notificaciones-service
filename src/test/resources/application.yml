@@ -1,0 +1,17 @@
+spring:
+  profiles:
+    active: test
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/capimovil_notificaciones_test}
+      database: ${MONGODB_DATABASE:capimovil_notificaciones_test}
+
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET:TEST_JWT_SECRET_FOR_AUTOMATED_TESTS_1234567890}
+    expiration-ms: 86400000
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false

@@ -37,7 +37,7 @@ public class NotificacionController {
     }
 
     @GetMapping("/usuario/{idUsuario}")
-    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','CONDUCTOR','SISTEMA')")
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','PADRE_FAMILIA','CONDUCTOR','SISTEMA')")
     public Page<NotificacionResponse> listarPorUsuario(
             @PathVariable String idUsuario,
             @PageableDefault(size = 20, sort = "fechaEnvio", direction = Sort.Direction.DESC) Pageable pageable
@@ -46,7 +46,7 @@ public class NotificacionController {
     }
 
     @GetMapping("/usuario/{idUsuario}/no-leidas")
-    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','CONDUCTOR','SISTEMA')")
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','PADRE_FAMILIA','CONDUCTOR','SISTEMA')")
     public Page<NotificacionResponse> listarNoLeidasPorUsuario(
             @PathVariable String idUsuario,
             @PageableDefault(size = 20, sort = "fechaEnvio", direction = Sort.Direction.DESC) Pageable pageable
@@ -55,7 +55,7 @@ public class NotificacionController {
     }
 
     @GetMapping("/usuario/{idUsuario}/no-leidas/count")
-    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','CONDUCTOR','SISTEMA')")
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','PADRE_FAMILIA','CONDUCTOR','SISTEMA')")
     public Map<String, Object> contarNoLeidas(@PathVariable String idUsuario) {
         return Map.of(
                 "idUsuario", idUsuario,
@@ -64,7 +64,7 @@ public class NotificacionController {
     }
 
     @GetMapping("/estudiante/{idEstudiante}")
-    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','CONDUCTOR','SISTEMA')")
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','PADRE_FAMILIA','CONDUCTOR','SISTEMA')")
     public Page<NotificacionResponse> listarPorEstudiante(
             @PathVariable String idEstudiante,
             @PageableDefault(size = 20, sort = "fechaEnvio", direction = Sort.Direction.DESC) Pageable pageable
@@ -73,7 +73,7 @@ public class NotificacionController {
     }
 
     @GetMapping("/recorrido/{idRecorrido}")
-    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','CONDUCTOR','SISTEMA')")
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','PADRE_FAMILIA','CONDUCTOR','SISTEMA')")
     public Page<NotificacionResponse> listarPorRecorrido(
             @PathVariable String idRecorrido,
             @PageableDefault(size = 20, sort = "fechaEnvio", direction = Sort.Direction.DESC) Pageable pageable
@@ -82,13 +82,13 @@ public class NotificacionController {
     }
 
     @PutMapping("/{id}/leer")
-    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','CONDUCTOR','SISTEMA')")
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','PADRE_FAMILIA','CONDUCTOR','SISTEMA')")
     public NotificacionResponse marcarComoLeida(@PathVariable String id) {
         return notificacionService.marcarComoLeida(id);
     }
 
     @PutMapping("/usuario/{idUsuario}/leer-todas")
-    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','CONDUCTOR','SISTEMA')")
+    @PreAuthorize("hasAnyRole('ADMINISTRADOR','PADRE','PADRE_FAMILIA','CONDUCTOR','SISTEMA')")
     public MarcarLeidasResponse marcarTodasComoLeidas(@PathVariable String idUsuario) {
         return notificacionService.marcarTodasComoLeidas(idUsuario);
     }
