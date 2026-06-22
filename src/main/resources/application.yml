@@ -11,9 +11,10 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
+      database: ${MONGODB_DATABASE:capimovil_notificaciones}
       auto-index-creation: true
-  mongodb:
-    database: ${MONGODB_DATABASE:capimovil_notificaciones}
+  jackson:
+    time-zone: ${SPRING_JACKSON_TIME_ZONE:America/Lima}
 
 management:
   endpoints:
@@ -48,12 +49,7 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-  mongodb:
-    database: ${MONGODB_DATABASE:capimovil_notificaciones}
-app:
-  jwt:
-    secret: ${APP_JWT_SECRET}
-    expiration-ms: ${APP_JWT_EXPIRATION_MS:86400000}
+      database: ${MONGODB_DATABASE:capimovil_notificaciones}
 
 ---
 spring:
@@ -63,12 +59,7 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-  mongodb:
-    database: ${MONGODB_DATABASE:capimovil_notificaciones}
-app:
-  jwt:
-    secret: ${APP_JWT_SECRET}
-    expiration-ms: ${APP_JWT_EXPIRATION_MS:86400000}
+      database: ${MONGODB_DATABASE:capimovil_notificaciones}
 
 ---
 spring:
@@ -78,9 +69,4 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-  mongodb:
-    database: ${MONGODB_DATABASE:capimovil_notificaciones}
-app:
-  jwt:
-    secret: ${APP_JWT_SECRET}
-    expiration-ms: ${APP_JWT_EXPIRATION_MS:86400000}
+      database: ${MONGODB_DATABASE:capimovil_notificaciones}
