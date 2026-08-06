@@ -17,6 +17,23 @@ public record NotificacionRequest(
 
         @Size(max = 80, message = "El recorrido no debe superar los 80 caracteres")
         String idRecorrido,
+        @Size(max = 160, message = "El nombre del estudiante no debe superar los 160 caracteres")
+        String nombreEstudiante,
+
+        @Size(max = 160, message = "El nombre de la ruta no debe superar los 160 caracteres")
+        String nombreRuta,
+
+        @Size(max = 250, message = "El origen no debe superar los 250 caracteres")
+        String origen,
+
+        @Size(max = 250, message = "El destino no debe superar los 250 caracteres")
+        String destino,
+
+        @Size(max = 160, message = "El nombre del paradero no debe superar los 160 caracteres")
+        String nombreParadero,
+
+        @Size(max = 250, message = "La direccion del paradero no debe superar los 250 caracteres")
+        String direccionParadero,
 
         @Size(max = 60, message = "El codigo de notificacion no debe superar los 60 caracteres")
         String codigoNotificacion,

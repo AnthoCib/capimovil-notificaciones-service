@@ -37,6 +37,13 @@ public class NotificacionDocumento {
 
     @Indexed
     private String idRecorrido;
+ // Datos legibles guardados como snapshot de la notificación
+    private String nombreEstudiante;
+    private String nombreRuta;
+    private String origen;
+    private String destino;
+    private String nombreParadero;
+    private String direccionParadero;
 
     @Indexed(unique = true)
     private String codigoNotificacion;
